@@ -67,11 +67,14 @@ if(string.IsNullOrEmpty(name))
     goto start;
      
 }
-year:
 Console.Write("Enter your birth year(yyyy) :");
 int.TryParse(Console.ReadLine(), out int birthYear);
 
 Console.WriteLine($"Hey {name}, you're roughly {DateAndTime.Now.Year - birthYear} years old");
+goto end;
 
 attemptCompleted:
 Console.WriteLine($"Your all attempts are completed");
+
+end:
+Console.WriteLine("Thankyou");
