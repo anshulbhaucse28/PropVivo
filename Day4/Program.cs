@@ -5,72 +5,72 @@ using System.Net.Cache;
 using System.Runtime.CompilerServices;
 using System.Security.AccessControl;
 
-// namespace Dotnet
-// {
-//     class Program{
-//          public static void Main(string[] args)
-//     {
-//         Character mage = new Mage();
-//         Character hero = new Warrior();
+namespace Day4
+{
+    class Program{
+         public static void Main(string[] args)
+    {
+        Character mage = new Mage();
+        Character hero = new Warrior();
 
-//         mage.Attack();
+        mage.Attack();
 
-//         ((Mage)mage).Fly();
+        ((Mage)mage).Fly();
 
-//         hero.Attack();
-//         }
-//     }
-// }
+        hero.Attack();
+        }
+    }
+}
 
 
-// interface IFlyAble
-// {
-//     public void Fly();
-// }
+interface IFlyAble
+{
+    public void Fly();
+}
 
-// class Character
-// {
-//     public int health;
-//     public string? name;
+class Character
+{
+    public int health;
+    public string? name;
 
-//     public string? ablity;
+    public string? ablity;
 
-//     public Character(){}
+    public Character(){}
 
-//     virtual public void Attack()
-//     {
-//         System.Console.WriteLine("Basic Attack");
-//     }
+    virtual public void Attack()
+    {
+        System.Console.WriteLine("Basic Attack");
+    }
 
-// }
+}
 
-// class Mage :  Character, IFlyAble
-// {
-//     int health = 70;
-//     string name = "Gandalf-TheGrey";
-//     string ability = "heal";
-//     public override void Attack()
-//     {
-//         System.Console.WriteLine("Mage attack with fire");
-//     }
+class Mage :  Character, IFlyAble
+{
+    int health = 70;
+    string name = "Gandalf-TheGrey";
+    string ability = "heal";
+    public override void Attack()
+    {
+        System.Console.WriteLine("Mage attack with fire");
+    }
 
-//     public void Fly()
-//     {
-//         System.Console.WriteLine("Mage flies with magic spells");
-//     }
-// }
+    public void Fly()
+    {
+        System.Console.WriteLine("Mage flies with magic spells");
+    }
+}
 
-// class Warrior : Character
-// {   
+class Warrior : Character
+{   
 
-//     int health = 100;
-//     string name = "Agyl";
-//     string ability = "Smash";
-//     public override void Attack()
-//     {
-//         System.Console.WriteLine("Warrior attacks with a mace");
-//     }
-// }
+    int health = 100;
+    string name = "Agyl";
+    string ability = "Smash";
+    public override void Attack()
+    {
+        System.Console.WriteLine("Warrior attacks with a mace");
+    }
+}
 
 
 // Method - reusable block of code
@@ -173,3 +173,15 @@ using System.Security.AccessControl;
 // multithreaded or snapshot safe work
 // varies by structure
 // Higher allocation/copying costs on writes
+
+// Debugging
+
+// int tempCount = 10;
+// tempCount++;
+
+// System.Console.WriteLine("Hello world");
+
+// F9 - breakpoint
+// F10 - Step Over
+// F11 - Step in
+// F5 - Run the project
