@@ -1,0 +1,128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PropVivo\\BattleArena\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:dragon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\iflyable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:iflyable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:warrior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|d:\\propvivo\\battlearena\\mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90B2392F-17C7-0428-9DA8-FD28674A9056}|BattleArena.csproj|solutionrelative:mage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dragon.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\Dragon.cs",
+              "RelativeDocumentMoniker": "Dragon.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\Dragon.cs",
+              "RelativeToolTip": "Dragon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:13:11.885Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IFlyable.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\IFlyable.cs",
+              "RelativeDocumentMoniker": "IFlyable.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\IFlyable.cs",
+              "RelativeToolTip": "IFlyable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:12:35.501Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Mage.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\Mage.cs",
+              "RelativeDocumentMoniker": "Mage.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\Mage.cs",
+              "RelativeToolTip": "Mage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:59:20.682Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Warrior.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\Warrior.cs",
+              "RelativeDocumentMoniker": "Warrior.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\Warrior.cs",
+              "RelativeToolTip": "Warrior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:59:11.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Character.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\Character.cs",
+              "RelativeDocumentMoniker": "Character.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\Character.cs",
+              "RelativeToolTip": "Character.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAowBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:49:04.78Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\PropVivo\\BattleArena\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\PropVivo\\BattleArena\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T12:49:06.433Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

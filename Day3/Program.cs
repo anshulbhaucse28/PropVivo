@@ -46,7 +46,6 @@
 
 // Console.WriteLine($"Hi {name}, you are roughly {2026 - birthYear} years old");
 
-// using Microsoft.VisualBasic;
 
 // var attempt = 3;
 
