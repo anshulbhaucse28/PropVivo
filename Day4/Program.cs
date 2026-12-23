@@ -130,7 +130,7 @@ class Warrior : Character
 // no IndexOutOfRange error
 
 
-// var ciites = new List<string> {"Jaipur", "Delhi", "Mumbai"};
+var ciites = new List<string> { "Jaipur", "Delhi", "Mumbai" };
 // System.Console.WriteLine($"Total cities : {ciites.Count}");
 
 // ciites.Add("Surat");
@@ -146,12 +146,12 @@ class Warrior : Character
 // No duplication of key is allowed
 // contains unique record by key
 
-// var studentScores = new Dictionary<string, int>
+//var studentScores = new Dictionary<string, int>
 // {
 //     {"Aarav", 88},
 //     {"Atharv", 94},
-//     // {"Aarav", 100}, // error
-// };
+     // {"Aarav", 100}, // error
+ };
 
 // foreach(var entry in studentScores)
 // {
