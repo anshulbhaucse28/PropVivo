@@ -175,11 +175,10 @@ class Program
 // LINQ to Entities (EF Core) : Translates C# into SQL for SQLite, SQL Server, PostgreSQl, etc.
 // LINQ to MongoDB / CosmosDB : Translates C# into NoSql database queries
 
-// CODE ----> EF CORE (ORM) ----> DB
+// CODE ----> EF CORE (ORM) ----> DB 
 // System.Data .Common or .Connector or .Adapter
 
 // DTO - data transfer object
 
 //Standard query adapters 
-
 
